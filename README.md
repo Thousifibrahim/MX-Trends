@@ -1,27 +1,25 @@
-# MX-Trends
+# MX Trends
 
-![stack: TypeScript](https://img.shields.io/badge/stack-TypeScript-3178C6) ![stack: CSS](https://img.shields.io/badge/stack-CSS-1572B6) ![stack: HTML](https://img.shields.io/badge/stack-HTML-E34F26) ![stack: JavaScript](https://img.shields.io/badge/stack-JavaScript-F7DF1E) ![platform: Web](https://img.shields.io/badge/platform-Web-6f42c1)
+A virtual clothing try-on web application with a React client and Express server.
 
-Web Application On trying Cloths Virtually .
+## Stack
 
-## Overview
+- React, TypeScript, and Vite
+- Express and Node.js
+- Tailwind CSS
+- In-memory application storage
 
-This repository contains the source code and supporting files for **MX-Trends**.
+## Infrastructure
 
-## Getting started
+The application builds both the Vite frontend and the bundled Node server with `npm run build`, then starts with `npm run start`.
+
+The earlier CodeSandbox URL is not listed as canonical hosting because that deployment is not owned by the intended ahilxdesigns account. A new provider deployment should be created under ahilxdesigns before a homepage is added back.
+
+## Local development
 
 ```bash
-git clone https://github.com/Thousifibrahim/MX-Trends.git
-cd MX-Trends
+npm install
+npm run dev
 ```
 
-Check the repository files for the project-specific entry point and setup requirements. Do not commit credentials, API keys, or private configuration files.
-
-## Project links
-
-- [Source code](https://github.com/Thousifibrahim/MX-Trends)
-- [Issues and discussions](https://github.com/Thousifibrahim/MX-Trends/issues)
-
-## License
-
-See the repository's `LICENSE` file, when present.
+Production uses the platform-provided `PORT` and should bind through `HOST=0.0.0.0` in the hosting environment.
